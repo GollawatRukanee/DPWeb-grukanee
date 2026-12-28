@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #333333;
+}
+
+#newButton {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#newButton:hover {
+    background-color: #1d4ed8;
+}
+
+#ft_list {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.todo {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #2563eb;
+    text-align: left;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    box-shadow: 0 2px 5px #00000015;
+}
+
+.todo:hover {
+    background-color: #eaf0ff;
+}
