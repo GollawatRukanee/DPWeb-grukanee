@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Table</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        table {
+            width: 100%;
+            height: 100vh;
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+        td {
+            text-align: center;
+            border: 1px solid black;
+            padding: 5px;
+            overflow-wrap: anywhere;
+        }
+
+        .first {
+            background-color: lightblue;
+            width: 50%;
+        }
+
+        .second {
+            background-color: lightcoral;
+            width: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table>
+        <tr>
+            <td class="first">Hello there!</td>
+            <td class="second">Welcome!</td>
+        </tr>
+    </table>
+
+</body>
+</html>
